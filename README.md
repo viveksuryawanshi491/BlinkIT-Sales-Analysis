@@ -1,54 +1,136 @@
-# BlinkIT Sales Analysis — SQL Project
+# BlinkIT Sales Analysis
+### A Data Analytics Project Using MySQL & Power BI
 
-## Overview
-A MySQL project analyzing BlinkIT grocery sales data through data inspection, standardization, data-quality checks, business KPIs, product analysis, outlet analysis, and advanced SQL.
+## Project Overview
 
-## Tools
-- MySQL
-- MySQL Workbench
-- SQL
+This project focuses on analyzing BlinkIT grocery sales data to understand product performance, sales trends, and outlet performance.
 
-## Dataset
-The imported MySQL table is `blinkit_data`. The user's current dataset contains 7,060 records.
+I used MySQL to inspect, prepare, and analyze the dataset and Power BI to create an interactive dashboard with key performance indicators (KPIs) and visualizations.
 
-Fields used include item identifier, fat content, item type, item weight, item visibility, outlet identifier, outlet establishment year, outlet location type, outlet size, outlet type, sales, and rating.
+This project demonstrates practical skills in SQL, data analysis, data cleaning, and business intelligence.
 
-## Workflow
-1. Database setup and table inspection
-2. Column-name standardization
-3. Fat-content label standardization
-4. Missing-value analysis
-5. Duplicate item-outlet combination analysis
-6. Creation of the `blinkit_cleaned` view
-7. Overall KPI analysis
-8. Product analysis by fat content, item type, visibility, and product
-9. Outlet analysis by type, location tier, size, and establishment year
-10. Advanced analysis using `CASE`, subqueries, CTEs, and `DENSE_RANK()`
-11. Consolidated business performance summary
+## Project Details
 
-## SQL Skills Demonstrated
-`SELECT`, `GROUP BY`, `HAVING`, `ORDER BY`, aggregate functions, `UPDATE`, `CASE`, NULL checks, duplicate analysis, views, subqueries, CTEs, window functions, ranking, and percentage calculations.
+- **Project Name:** BlinkIT Sales Analysis
+- **Prepared By:** Vivek Suryawanshi
+- **Project Domain:** Data Analytics
+- **Dataset:** BlinkIT Grocery Sales Dataset
+- **Total Records:** 7,060
+- **Tools & Technologies:** MySQL, SQL, Power BI
 
-## How to Run
-1. Import the CSV into MySQL Workbench as `blinkit_data` in the `blinkit_analysis` database.
-2. Open `BlinkIT_Sales_Analysis.sql`.
-3. Execute it section by section in order.
-4. If the first column is already named `Item_Fat_Content`, skip the `ALTER TABLE` statement in Section 3.
-5. Review the result sets and add your actual findings below.
+## Tools Used
 
-## Data Quality Notes
-- The fat-content update standardizes `reg` / `Regular` to `Regular` and `LF` / `Low Fat` to `Low Fat`.
-- The duplicate query identifies repeated item-outlet combinations; it does not delete rows. A repeated combination is not automatically an erroneous duplicate.
-- The NULL analysis checks SQL NULLs in selected columns only; it does not test every possible blank or invalid value.
-- The visibility bands are analytical categories defined for this project, not official BlinkIT classifications.
-- The user's reported NULL check returned zero missing values across the selected columns. Re-run the checks if the source table changes.
+| Tool | Purpose |
+|---|---|
+| MySQL Workbench | Database management and SQL analysis |
+| SQL | Data cleaning, querying, and analysis |
+| Power BI | Interactive dashboards and data visualization |
 
-## Business Insights
-Add findings here only after reviewing the actual query outputs. For example, document the highest-sales item category, best-performing outlet type, location-tier comparison, and sales contribution percentages using your measured results.
+## Project Workflow
+
+1. Imported the BlinkIT grocery sales dataset into MySQL Workbench.
+2. Inspected the dataset structure and records.
+3. Standardized inconsistent fat-content values.
+4. Checked missing values and repeated item-outlet combinations.
+5. Created a cleaned SQL view named `blinkit_cleaned`.
+6. Performed sales and product analysis using SQL queries.
+7. Analyzed outlet performance by type, size, and location.
+8. Created an interactive Power BI dashboard.
+9. Prepared the final project report and dashboard screenshot.
+
+## SQL Analysis
+
+The SQL analysis includes:
+
+- Overall sales performance and business KPIs.
+- Sales by product fat content.
+- Sales by item type.
+- Outlet performance analysis.
+- Sales by outlet location and size.
+- Outlet establishment year analysis.
+- Item visibility analysis.
+- Top-performing products.
+- Ranking and percentage contribution analysis.
+
+**SQL Concepts Used:**
+
+`SELECT`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`, Aggregate Functions, `CASE`, Subqueries, CTEs, Views, and Window Functions.
+
+## Power BI Dashboard
+
+I developed an interactive Power BI dashboard to understand the overall sales performance of BlinkIT.
+
+### Key Performance Indicators (KPIs)
+
+- Total Sales
+- Average Sales
+- Number of Items
+- Average Rating
+
+### Dashboard Visualizations
+
+- Sales by Fat Content
+- Sales by Item Type
+- Fat Content by Outlet
+- Sales by Outlet Establishment Year
+- Sales by Outlet Size
+- Sales by Outlet Location
+- Sales by Outlet Type
+
+## Dashboard Preview
+
+![BlinkIT Power BI Dashboard](Images/PowerBi_screenshot.png)
+
+## Key Dashboard Metrics
+
+| KPI | Value |
+|---|---:|
+| Total Sales | $1.20M |
+| Average Sales | 140.99 |
+| Number of Items | 8,523 |
+| Average Rating | 3.92 |
+
+*Values are based on the Power BI dashboard.*
 
 ## Repository Structure
+
 ```text
 BlinkIT-Sales-Analysis/
-├── BlinkIT_Sales_Analysis.sql
-└── README.md
+│
+├── README.md
+│
+├── SQL/
+│   └── Blinkit_Sales_Analysis_SQL.sql
+│
+├── PowerBI/
+│   └── Blinkit_Sales_Analysis_PowerBi.pbix
+│
+├── Report/
+│   └── Blinkit_Sales_Analysis_Report.pdf
+│
+└── Images/
+    └── PowerBi_screenshot.png
 ```
+
+## Skills Demonstrated
+
+- SQL and MySQL Workbench
+- Data Cleaning and Preparation
+- Exploratory Data Analysis
+- Business Data Analysis
+- Power BI Dashboard Development
+- Data Visualization
+- KPI Analysis
+- Business Insights
+
+## Conclusion
+
+Through this project, I gained practical experience in analyzing grocery sales data using MySQL and Power BI.
+
+I learned how to prepare data, write SQL queries, analyze business performance, and present findings through an interactive dashboard.
+
+This project helped me strengthen my practical understanding of data analytics and business intelligence tools.
+
+---
+
+**Created by Vivek Suryawanshi**
